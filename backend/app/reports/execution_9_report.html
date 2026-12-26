@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>TestPilot AI - Execution Report #9</title>
+
+<style>
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+    margin: 0;
+    padding: 30px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+h1 {
+    color: #1d4ed8;
+}
+
+h2 {
+    margin-top: 35px;
+    color: #1e3a8a;
+}
+
+.summary {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.card {
+    padding: 20px;
+    border-radius: 10px;
+    background: #eff6ff;
+}
+
+.card h2 {
+    margin: 0;
+    font-size: 28px;
+}
+
+.card p {
+    color: #64748b;
+}
+
+.passed {
+    color: #166534;
+    background: #dcfce7;
+}
+
+.failed {
+    color: #991b1b;
+    background: #fee2e2;
+}
+
+.other {
+    color: #92400e;
+    background: #fef3c7;
+}
+
+.status, .severity {
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #e2e8f0;
+    overflow-wrap: anywhere;
+}
+
+th {
+    background: #f1f5f9;
+}
+
+.failure-card {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-left: 5px solid #dc2626;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.failure-card h3 {
+    color: #b91c1c;
+}
+
+.failure-card h4 {
+    margin-bottom: 5px;
+}
+
+.evidence {
+    overflow-wrap: anywhere;
+    font-size: 13px;
+}
+
+.footer {
+    margin-top: 35px;
+    color: #64748b;
+    border-top: 1px solid #e2e8f0;
+    padding-top: 15px;
+}
+
+@media (max-width: 700px) {
+    .summary {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    body {
+        padding: 10px;
+    }
+
+    .container {
+        padding: 15px;
+        overflow-x: auto;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>TestPilot AI - Test Execution Report</h1>
+
+<p><strong>Execution ID:</strong> 9</p>
+<p><strong>Project ID:</strong> 1</p>
+<p><strong>Test Suite:</strong>
+Browser Evidence Persistence Test</p>
+<p><strong>Execution Status:</strong>
+COMPLETED</p>
+
+<div class="summary">
+
+<div class="card">
+<h2>3</h2>
+<p>Total Tests</p>
+</div>
+
+<div class="card passed">
+<h2>1</h2>
+<p>Passed</p>
+</div>
+
+<div class="card failed">
+<h2>2</h2>
+<p>Failed</p>
+</div>
+
+<div class="card">
+<h2>33.3%</h2>
+<p>Pass Rate</p>
+</div>
+
+</div>
+
+<h2>Execution Analytics</h2>
+
+<p><strong>Pass Rate:</strong> 33.3%</p>
+<p><strong>Failure Rate:</strong> 66.7%</p>
+<p><strong>Other Results:</strong> 0</p>
+
+<h2>Failure Severity Distribution</h2>
+
+<table>
+<thead>
+<tr>
+<th>Severity</th>
+<th>Count</th>
+</tr>
+</thead>
+<tbody>
+
+        <tr>
+            <td>CRITICAL</td>
+            <td>0</td>
+        </tr>
+        
+        <tr>
+            <td>HIGH</td>
+            <td>1</td>
+        </tr>
+        
+        <tr>
+            <td>MEDIUM</td>
+            <td>1</td>
+        </tr>
+        
+        <tr>
+            <td>LOW</td>
+            <td>0</td>
+        </tr>
+        
+</tbody>
+</table>
+
+<h2>Failure Category Distribution</h2>
+
+<table>
+<thead>
+<tr>
+<th>Failure Category</th>
+<th>Count</th>
+</tr>
+</thead>
+<tbody>
+
+        <tr>
+            <td>locator_issue</td>
+            <td>1</td>
+        </tr>
+        
+        <tr>
+            <td>test_step_parser_error</td>
+            <td>1</td>
+        </tr>
+        
+</tbody>
+</table>
+
+<h2>AI Failure Intelligence</h2>
+
+
+        <section class="failure-card">
+            <h3>Verify invalid login error message</h3>
+
+            <p><strong>Result ID:</strong> 13</p>
+            <p><strong>Severity:</strong>
+                <span class="severity">
+                    MEDIUM
+                </span>
+            </p>
+            <p><strong>Failure Category:</strong>
+                test_step_parser_error
+            </p>
+
+            <h4>Root Cause</h4>
+            <p>The StepParser does not support the instruction provided in the test case. Expected behavior: an appropriate invalid login error message should be displayed..</p>
+
+            <h4>Severity Reason</h4>
+            <p>The test instruction is unsupported by the current test parser. This is an automation limitation rather than confirmed application failure. The test is marked high priority, so its severity has been increased by one level.</p>
+
+            <h4>Suggested Fix</h4>
+            <p>Use a supported test instruction or extend StepParser with a validated action handler.</p>
+
+            <h4>Recommended Action</h4>
+            <p>Investigate the failure, verify its impact, and include the fix in the appropriate development cycle.</p>
+
+            <h4>Screenshot Evidence Path</h4>
+            <p class="evidence">No screenshot captured</p>
+        </section>
+        
+        <section class="failure-card">
+            <h3>Verify invalid username field locator</h3>
+
+            <p><strong>Result ID:</strong> 14</p>
+            <p><strong>Severity:</strong>
+                <span class="severity">
+                    HIGH
+                </span>
+            </p>
+            <p><strong>Failure Category:</strong>
+                locator_issue
+            </p>
+
+            <h4>Root Cause</h4>
+            <p>The browser automation could not locate the requested page element. The failed browser action and Playwright error indicate a possible incorrect or unavailable selector. Expected behavior: the username field should be located and filled.. Actual result: final browser url: https://www.saucedemo.com/.</p>
+
+            <h4>Severity Reason</h4>
+            <p>A browser locator failure prevents the requested automated interaction. Business impact is not established by the available evidence. The test is marked high priority, so its severity has been increased by one level.</p>
+
+            <h4>Suggested Fix</h4>
+            <p>Inspect the captured page content and DOM, verify the CSS selector, and prefer stable attributes or accessible roles. Confirm that the element exists before interacting with it.</p>
+
+            <h4>Recommended Action</h4>
+            <p>Prioritize investigation and resolve the affected application functionality.</p>
+
+            <h4>Screenshot Evidence Path</h4>
+            <p class="evidence">C:\Users\kakal\testpilot-ai\backend\failure_evidence\failure_3_20261218_115505.png</p>
+        </section>
+        
+
+<h2>Individual Test Results</h2>
+
+<table>
+<thead>
+<tr>
+<th>Result ID</th>
+<th>Test Case</th>
+<th>Status</th>
+<th>Duration</th>
+<th>Actual Result</th>
+<th>Error</th>
+</tr>
+</thead>
+
+<tbody>
+
+        <tr>
+            <td>12</td>
+            <td>Verify successful user login</td>
+            <td>
+                <span class="status passed">
+                    PASSED
+                </span>
+            </td>
+            <td>3.14 seconds</td>
+            <td>Final browser URL: https://www.saucedemo.com/inventory.html</td>
+            <td>None</td>
+        </tr>
+        
+        <tr>
+            <td>13</td>
+            <td>Verify invalid login error message</td>
+            <td>
+                <span class="status failed">
+                    FAILED
+                </span>
+            </td>
+            <td>0.00 seconds</td>
+            <td>Not available</td>
+            <td>Unsupported natural-language test step: Perform an unsupported verification action</td>
+        </tr>
+        
+        <tr>
+            <td>14</td>
+            <td>Verify invalid username field locator</td>
+            <td>
+                <span class="status failed">
+                    FAILED
+                </span>
+            </td>
+            <td>11.80 seconds</td>
+            <td>Final browser URL: https://www.saucedemo.com/</td>
+            <td>Locator.fill: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator(&quot;#invalid-user-name&quot;)
+</td>
+        </tr>
+        
+</tbody>
+</table>
+
+<div class="footer">
+<p>Generated by TestPilot AI on 2026-12-18 09:57:46 UTC</p>
+<p>Automated software testing and failure intelligence platform.</p>
+</div>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>TestPilot AI - Execution Report #10</title>
+
+<style>
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+    margin: 0;
+    padding: 30px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+h1 {
+    color: #1d4ed8;
+}
+
+h2 {
+    margin-top: 35px;
+    color: #1e3a8a;
+}
+
+.summary {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.card {
+    padding: 20px;
+    border-radius: 10px;
+    background: #eff6ff;
+}
+
+.card h2 {
+    margin: 0;
+    font-size: 28px;
+}
+
+.card p {
+    color: #64748b;
+}
+
+.passed {
+    color: #166534;
+    background: #dcfce7;
+}
+
+.failed {
+    color: #991b1b;
+    background: #fee2e2;
+}
+
+.other {
+    color: #92400e;
+    background: #fef3c7;
+}
+
+.status, .severity {
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #e2e8f0;
+    overflow-wrap: anywhere;
+}
+
+th {
+    background: #f1f5f9;
+}
+
+.failure-card {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-left: 5px solid #dc2626;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.failure-card h3 {
+    color: #b91c1c;
+}
+
+.failure-card h4 {
+    margin-bottom: 5px;
+}
+
+.evidence {
+    overflow-wrap: anywhere;
+    font-size: 13px;
+}
+
+.footer {
+    margin-top: 35px;
+    color: #64748b;
+    border-top: 1px solid #e2e8f0;
+    padding-top: 15px;
+}
+
+@media (max-width: 700px) {
+    .summary {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    body {
+        padding: 10px;
+    }
+
+    .container {
+        padding: 15px;
+        overflow-x: auto;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>TestPilot AI - Test Execution Report</h1>
+
+<p><strong>Execution ID:</strong> 10</p>
+<p><strong>Project ID:</strong> 1</p>
+<p><strong>Test Suite:</strong>
+Authentication Test Suite</p>
+<p><strong>Execution Status:</strong>
+COMPLETED</p>
+
+<div class="summary">
+
+<div class="card">
+<h2>4</h2>
+<p>Total Tests</p>
+</div>
+
+<div class="card passed">
+<h2>1</h2>
+<p>Passed</p>
+</div>
+
+<div class="card failed">
+<h2>3</h2>
+<p>Failed</p>
+</div>
+
+<div class="card">
+<h2>25.0%</h2>
+<p>Pass Rate</p>
+</div>
+
+</div>
+
+<h2>Execution Analytics</h2>
+
+<p><strong>Pass Rate:</strong> 25.0%</p>
+<p><strong>Failure Rate:</strong> 75.0%</p>
+<p><strong>Other Results:</strong> 0</p>
+
+<h2>Failure Severity Distribution</h2>
+
+<table>
+<thead>
+<tr>
+<th>Severity</th>
+<th>Count</th>
+</tr>
+</thead>
+<tbody>
+
+        <tr>
+            <td>CRITICAL</td>
+            <td>0</td>
+        </tr>
+        
+        <tr>
+            <td>HIGH</td>
+            <td>0</td>
+        </tr>
+        
+        <tr>
+            <td>MEDIUM</td>
+            <td>0</td>
+        </tr>
+        
+        <tr>
+            <td>LOW</td>
+            <td>0</td>
+        </tr>
+        
+</tbody>
+</table>
+
+<h2>Failure Category Distribution</h2>
+
+<table>
+<thead>
+<tr>
+<th>Failure Category</th>
+<th>Count</th>
+</tr>
+</thead>
+<tbody>
+
+        <tr><td colspan="2">No failure categories available.</td></tr>
+        
+</tbody>
+</table>
+
+<h2>AI Failure Intelligence</h2>
+
+
+        <section class="failure-card">
+            <h3>Verify invalid login error message</h3>
+
+            <p><strong>Result ID:</strong> 16</p>
+            <p><strong>Severity:</strong>
+                <span class="severity">
+                    UNASSESSED
+                </span>
+            </p>
+            <p><strong>Failure Category:</strong>
+                Not classified
+            </p>
+
+            <h4>Root Cause</h4>
+            <p>Unsupported natural-language test step: Perform an unsupported verification action</p>
+
+            <h4>Severity Reason</h4>
+            <p>Severity assessment not available.</p>
+
+            <h4>Suggested Fix</h4>
+            <p>Manual investigation required.</p>
+
+            <h4>Recommended Action</h4>
+            <p>Investigate this failure.</p>
+
+            <h4>Screenshot Evidence Path</h4>
+            <p class="evidence">No screenshot captured</p>
+        </section>
+        
+        <section class="failure-card">
+            <h3>Verify invalid username field locator</h3>
+
+            <p><strong>Result ID:</strong> 17</p>
+            <p><strong>Severity:</strong>
+                <span class="severity">
+                    UNASSESSED
+                </span>
+            </p>
+            <p><strong>Failure Category:</strong>
+                Not classified
+            </p>
+
+            <h4>Root Cause</h4>
+            <p>Locator.fill: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator(&quot;#invalid-user-name&quot;)
+</p>
+
+            <h4>Severity Reason</h4>
+            <p>Severity assessment not available.</p>
+
+            <h4>Suggested Fix</h4>
+            <p>Manual investigation required.</p>
+
+            <h4>Recommended Action</h4>
+            <p>Investigate this failure.</p>
+
+            <h4>Screenshot Evidence Path</h4>
+            <p class="evidence">C:\Users\kakal\testpilot-ai\backend\failure_evidence\failure_3_20261218_150541.png</p>
+        </section>
+        
+        <section class="failure-card">
+            <h3>Verify user login</h3>
+
+            <p><strong>Result ID:</strong> 18</p>
+            <p><strong>Severity:</strong>
+                <span class="severity">
+                    UNASSESSED
+                </span>
+            </p>
+            <p><strong>Failure Category:</strong>
+                Not classified
+            </p>
+
+            <h4>Root Cause</h4>
+            <p>Unsupported natural-language test step: Open the login page</p>
+
+            <h4>Severity Reason</h4>
+            <p>Severity assessment not available.</p>
+
+            <h4>Suggested Fix</h4>
+            <p>Manual investigation required.</p>
+
+            <h4>Recommended Action</h4>
+            <p>Investigate this failure.</p>
+
+            <h4>Screenshot Evidence Path</h4>
+            <p class="evidence">No screenshot captured</p>
+        </section>
+        
+
+<h2>Individual Test Results</h2>
+
+<table>
+<thead>
+<tr>
+<th>Result ID</th>
+<th>Test Case</th>
+<th>Status</th>
+<th>Duration</th>
+<th>Actual Result</th>
+<th>Error</th>
+</tr>
+</thead>
+
+<tbody>
+
+        <tr>
+            <td>15</td>
+            <td>Verify successful user login</td>
+            <td>
+                <span class="status passed">
+                    PASSED
+                </span>
+            </td>
+            <td>13.22 seconds</td>
+            <td>Final browser URL: https://www.saucedemo.com/inventory.html</td>
+            <td>None</td>
+        </tr>
+        
+        <tr>
+            <td>16</td>
+            <td>Verify invalid login error message</td>
+            <td>
+                <span class="status failed">
+                    FAILED
+                </span>
+            </td>
+            <td>0.00 seconds</td>
+            <td>Not available</td>
+            <td>Unsupported natural-language test step: Perform an unsupported verification action</td>
+        </tr>
+        
+        <tr>
+            <td>17</td>
+            <td>Verify invalid username field locator</td>
+            <td>
+                <span class="status failed">
+                    FAILED
+                </span>
+            </td>
+            <td>11.36 seconds</td>
+            <td>Final browser URL: https://www.saucedemo.com/</td>
+            <td>Locator.fill: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator(&quot;#invalid-user-name&quot;)
+</td>
+        </tr>
+        
+        <tr>
+            <td>18</td>
+            <td>Verify user login</td>
+            <td>
+                <span class="status failed">
+                    FAILED
+                </span>
+            </td>
+            <td>0.00 seconds</td>
+            <td>Not available</td>
+            <td>Unsupported natural-language test step: Open the login page</td>
+        </tr>
+        
+</tbody>
+</table>
+
+<div class="footer">
+<p>Generated by TestPilot AI on 2026-12-18 09:57:45 UTC</p>
+<p>Automated software testing and failure intelligence platform.</p>
+</div>
+
+</div>
+</body>
+</html>

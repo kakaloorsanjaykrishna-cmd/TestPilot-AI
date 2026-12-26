@@ -1,0 +1,17 @@
+
+fastapi
+uvicorn[standard]
+python-dotenv
+pydantic
+pydantic-settings
+sqlalchemy
+psycopg[binary]
+alembic
+langchain
+langgraph
+langchain-openai
+playwright
+pytest
+pytest-playwright
+python-multipart
+httpx
